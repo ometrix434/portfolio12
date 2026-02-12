@@ -1,0 +1,325 @@
+﻿
+> ava@0.1.0 lint
+> next lint
+
+node.exe : 
+At line:1 char:1
++ & "C:\Program Files
+\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (:String   
+ ) [], RemoteExce    
+ption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+./src/app/api/chat/ro
+ute.ts
+23:14  Error: 
+'parseError' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+92:19  Error: 
+Unexpected any. 
+Specify a different 
+type.  @typescript-es
+lint/no-explicit-any
+
+./src/app/page.tsx
+7:10  Error: 
+'MarqueeDemo' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+12:10  Error: 
+'SmoothCursor' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+
+./src/components/Chat
+bot/Chatbot.tsx
+86:9  Error: 
+'resetChat' is 
+assigned a value but 
+never used.  @typescr
+ipt-eslint/no-unused-
+vars
+
+./src/components/comp
+aniess/CompanyList.ts
+x
+37:33  Error: 
+Unexpected any. 
+Specify a different 
+type.  @typescript-es
+lint/no-explicit-any
+
+./src/components/Cont
+act/ContactForm.tsx
+67:14  Error: 
+'error' is defined 
+but never used.  @typ
+escript-eslint/no-unu
+sed-vars
+
+./src/components/FAQ/
+Faq.tsx
+103:26  Error: 
+'index' is defined 
+but never used.  @typ
+escript-eslint/no-unu
+sed-vars
+
+./src/components/Head
+er/Header.tsx
+11:10  Error: 
+'active' is assigned 
+a value but never 
+used.  @typescript-es
+lint/no-unused-vars
+92:36  Error: 
+'index' is defined 
+but never used.  @typ
+escript-eslint/no-unu
+sed-vars
+
+./src/components/Hero
+Section/Background.ts
+x
+7:8  Error: 
+'LottiePlayer' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+8:8  Error: 
+'animationData' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+27:28  Error: 'id' 
+is defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+27:33  Error: 
+Unexpected any. 
+Specify a different 
+type.  @typescript-es
+lint/no-explicit-any
+
+./src/components/Lets
+StartStartup/LetsStar
+tStartup.tsx
+7:10  Error: 
+'SpinningText' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+
+./src/components/Lott
+iePlayer.tsx
+6:18  Error: 
+Unexpected any. 
+Specify a different 
+type.  @typescript-es
+lint/no-explicit-any
+
+./src/components/magi
+cui/animated-beam.tsx
+97:16  Error: 
+'entry' is assigned 
+a value but never 
+used.  @typescript-es
+lint/no-unused-vars
+97:16  Error: 
+'entry' is never 
+reassigned. Use 
+'const' instead.  
+prefer-const
+
+./src/components/magi
+cui/bento-grid.tsx
+40:3  Error: 'Icon' 
+is defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+42:3  Error: 'href' 
+is assigned a value 
+but never used.  @typ
+escript-eslint/no-unu
+sed-vars
+
+./src/components/magi
+cui/script-copy-btn.t
+sx
+3:10  Error: 
+'Button' is defined 
+but never used.  @typ
+escript-eslint/no-unu
+sed-vars
+6:10  Error: 
+'motion' is defined 
+but never used.  @typ
+escript-eslint/no-unu
+sed-vars
+21:3  Error: 'showMul
+tiplePackageOptions' 
+is assigned a value 
+but never used.  @typ
+escript-eslint/no-unu
+sed-vars
+29:26  Error: 
+'setPackageManager' 
+is assigned a value 
+but never used.  @typ
+escript-eslint/no-unu
+sed-vars
+
+./src/components/magi
+cui/spinning-text.tsx
+3:18  Error: 
+'Transition' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+14:16  Error: 
+Unexpected any. 
+Specify a different 
+type.  @typescript-es
+lint/no-explicit-any
+
+./src/components/Marq
+uee/Marquee.tsx
+4:8  Error: 'Image' 
+is defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+71:3  Error: 'img' 
+is defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+73:3  Error: 
+'username' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+111:31  Error: 
+'reviews' is defined 
+but never used.  @typ
+escript-eslint/no-unu
+sed-vars
+111:42  Error: 
+Unexpected any. 
+Specify a different 
+type.  @typescript-es
+lint/no-explicit-any
+
+./src/components/Open
+ToWorkBadge.tsx
+1:17  Error: 
+'useEffect' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+1:28  Error: 
+'useState' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+
+./src/components/Proj
+ects/Project.tsx
+9:20  Error: 
+'useEffect' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+598:24  Error: `'` 
+can be escaped with 
+`&apos;`, `&lsquo;`, 
+`&#39;`, `&rsquo;`.  
+react/no-unescaped-en
+tities
+
+./src/components/Sect
+ion.tsx
+10:31  Error: 
+'className' is 
+assigned a value but 
+never used.  @typescr
+ipt-eslint/no-unused-
+vars
+
+./src/components/Serv
+ices/Services.tsx
+8:3  Error: 'Code2' 
+is defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+9:3  Error: 'Zap' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+89:36  Error: 'id' 
+is defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+89:42  Error: 
+Unexpected any. 
+Specify a different 
+type.  @typescript-es
+lint/no-explicit-any
+
+./src/components/Smoo
+thScroll.tsx
+5:52  Error: 
+Unexpected any. 
+Specify a different 
+type.  @typescript-es
+lint/no-explicit-any
+
+./src/components/ui/s
+mooth-cursor.tsx
+92:10  Error: 
+'isMoving' is 
+assigned a value but 
+never used.  @typescr
+ipt-eslint/no-unused-
+vars
+
+./src/components/WhyC
+hooseUs/WhyChooseUs.t
+sx
+1:10  Error: 
+'CalendarIcon' is 
+defined but never 
+used.  @typescript-es
+lint/no-unused-vars
+183:35  Error: 
+Unexpected any. 
+Specify a different 
+type.  @typescript-es
+lint/no-explicit-any
+183:45  Error: 
+Unexpected any. 
+Specify a different 
+type.  @typescript-es
+lint/no-explicit-any
+
+info  - Need to 
+disable some ESLint 
+rules? Learn more 
+here: https://nextjs.
+org/docs/basic-featur
+es/eslint#disabling-r
+ules
